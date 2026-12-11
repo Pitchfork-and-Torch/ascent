@@ -7,7 +7,7 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-__version__ = "2.2.0"
+__version__ = "2.2.1"
 
 
 def _vendor_dir() -> Path:

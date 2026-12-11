@@ -1,6 +1,6 @@
 # ascent-wire (JavaScript)
 
-Browser / Node codec for the ASCENT wire standard (2.1.0), including SkyPulse PATHHINT.
+Browser / Node codec for the ASCENT wire standard (2.2.1), including SkyPulse PATHHINT and Delay Hull TURN.
 
 ## Install
 

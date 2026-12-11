@@ -32,6 +32,5 @@
 ## Run
 
 ```bash
-set PYTHONPATH=ref
-py -3 tests/test_ascent_d_satellite.py
+PYTHONPATH=ref python tests/test_ascent_d_satellite.py
 ```

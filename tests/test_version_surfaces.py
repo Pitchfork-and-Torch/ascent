@@ -13,7 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 SPEC = "1.0.0-rc1"
 NEXUS = "4.0.1"
-WIRE = "2.2.0"
+WIRE = "2.2.1"
 
 def _read(rel: str) -> str:
     return (ROOT / rel).read_text(encoding="utf-8-sig")
@@ -61,7 +61,7 @@ def test_llms_and_site() -> None:
     llms = _read("site/public/llms.txt")
     assert f"Architecture card: **v{NEXUS}**" in llms
     assert f"SPEC: **{SPEC}**" in llms
-    assert f"ascent-wire {WIRE} published" in llms
+    assert f"ascent-wire {WIRE}" in llms
     assert "after publish" not in llms
     assert "Which version should I cite?" in llms
     assert "Does ASCENT unlock OrbitStack dual-gate?" in llms

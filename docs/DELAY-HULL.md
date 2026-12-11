@@ -1,7 +1,7 @@
 # Delay Hull
 
-**Nexus:** 4.0.0  
-**Wire:** ascent-wire 2.2.0  
+**Nexus:** 4.0.1  
+**Wire:** ascent-wire 2.2.1  
 **SPEC:** 1.0.0-rc1 plus this appendix (also in SPEC.md)  
 **Cont / P9:** frozen
 
@@ -20,7 +20,7 @@ The contact lab is an injected clock and a list of windows `[open, close)`. It i
 - BP/LTP on the Starlink IP path
 - A thaw of Cont `0xA0-0xBF` or of P9
 - SPEC 1.0.0 final
-- AEGIR production, LDPC, or a LeoAware cook
+- AEGIR production, LDPC, or a LeoAware integration
 
 Starlink IP stays **ASCENT-E-LEO** (PATHHINT CRC or short RS, not both, no full P9). The delay spool may use **ASCENT-D**. Do not stack CRC and RS on the same bytes as a requirement.
 
@@ -41,8 +41,7 @@ SPEC C.3.2 was already normative. 2.2.0 adds goldens: reorder by `chunk_index`, 
 ## Run
 
 ```bash
-set PYTHONPATH=ref
-python tests/test_delay_hull.py
+PYTHONPATH=ref python tests/test_delay_hull.py
 node tests/run_js_lock.js
 ```
 

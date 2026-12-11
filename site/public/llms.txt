@@ -7,8 +7,8 @@
 - Tweet / OG share card: **v4.0.1** (1200x630 premium hero + wire constellation)
 - SPEC: **1.0.0-rc1** (+ SkyPulse PATHHINT appendix + Delay Hull TURN appendix)
 - Packing: Cont 0xA0-0xBF (5-bit) ASCENT-V frozen
-- Python: ascent-wire 2.2.0 published (`pip install ascent-wire`)
-- JavaScript: ascent-wire 2.2.0 published (`npm install ascent-wire`)
+- Python: ascent-wire 2.2.1 (`pip install ascent-wire`)
+- JavaScript: ascent-wire 2.2.1 (`npm install ascent-wire`)
 - License: MIT
 - Site: https://ascent.jonbailey.xyz/
 - Infographic: https://ascent.jonbailey.xyz/infographic.png?v=4.0.1
@@ -79,7 +79,7 @@ Q: Where is the normative code?
 A: GitHub Pitchfork-and-Torch/ascent - SPEC.md and ref/ascent_codec.py. Site JS tracks frozen Cont 0xA0-0xBF packing.
 
 Q: Which version should I cite?
-A: SPEC 1.0.0-rc1 is the wire law. Nexus / architecture card is 4.0.1 Delay Hull (TURN 0xC6 contact window; Cont and P9 stay frozen). Packages ascent-wire 2.2.0 are published on PyPI and npm. A Nexus card bump does not thaw the RC freeze.
+A: SPEC 1.0.0-rc1 is the wire law. Nexus / architecture card is 4.0.1 Delay Hull (TURN 0xC6 contact window; Cont and P9 stay frozen). Packages ascent-wire 2.2.1 are the Python and JavaScript packages in this repository. A Nexus card bump does not thaw the RC freeze.
 
 Q: Does ASCENT unlock OrbitStack dual-gate?
 A: No. PATHHINT is an open fail-closed hint. Dual-gate remains a paid OrbitStack product fence. This repo does not implement, enable, or claim dual-gate wins.

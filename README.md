@@ -50,8 +50,8 @@ Follow: [@suddenlyjon](https://x.com/suddenlyjon)
 | Nexus site / architecture card | **4.0.1** |
 | SPEC | **1.0.0-rc1** (+ SkyPulse appendix) |
 | Frozen Cont packing (ASCENT-V) | Cont `0xA0-0xBF` (5-bit) |
-| Python package (PyPI) | **ascent-wire 2.2.0** |
-| JS package (npm) | **ascent-wire 2.2.0** |
+| Python package (PyPI) | **ascent-wire 2.2.1** |
+| JS package (npm) | **ascent-wire 2.2.1** |
 
 ## Quick start
 
@@ -70,9 +70,8 @@ python ref/ascent_decode.py examples/hello-universe.ascent.bin --json
 ### Golden tests (shared codec)
 
 ```bash
-# from repo root
-set PYTHONPATH=ref
-python tests/test_ascent_codec.py
+# from repo root (bash). On Windows cmd: set PYTHONPATH=ref first.
+PYTHONPATH=ref python tests/test_ascent_codec.py
 ```
 
 Shared library: `ref/ascent_codec.py` (ASCENT-7, frozen ASCENT-V, UTF-8 MM bridge). Lab non-ASCII modes on the live site: **ASCENT-V** / **UTF-8 bridge** / **ASCENT-7 reject**.
@@ -82,8 +81,7 @@ Shared library: `ref/ascent_codec.py` (ASCENT-7, frozen ASCENT-V, UTF-8 MM bridg
 P9 outer frame with RS(255,223), erase-on-fail. Uses **public Celestrak ISS TLE** and a LEO BER channel model. **No RF transmit.**
 
 ```bash
-set PYTHONPATH=ref
-python tests/test_ascent_d_satellite.py
+PYTHONPATH=ref python tests/test_ascent_d_satellite.py
 ```
 
 Module: `ref/ascent_d.py`.
@@ -94,8 +92,7 @@ Fail-closed path hint for Starlink-class IP. Improves **usable session bandwidth
 and continuity under LEO. **Does not raise RF Mbps.** Not a bare "bandwidth upgrade."
 
 ```bash
-set PYTHONPATH=ref
-python tests/test_skypulse.py
+PYTHONPATH=ref python tests/test_skypulse.py
 python -m ascent pathhint --profile ASCENT-E-LEO
 python examples/ascent_starlink_client/daemon.py --pathhint
 ```
@@ -107,12 +104,11 @@ Docs: [docs/SKYPULSE.md](docs/SKYPULSE.md). Profile note: **ASCENT-E-LEO** (ligh
 **AEGIR** is a first-class P7 encryption suite: dual-core hybrid KEM (ML-KEM + X25519), History-Bound Outer Pad, agent-fenced ceremony (ROLE/CAP), Ghost Continuum IMS seals, and append-only registry (no silent downgrade). Design: [design/AEGIR.md](design/AEGIR.md). Registry seeds: SPEC.md C.3.3.
 
 ```bash
-set PYTHONPATH=ref
-python ref/aegir_sketch.py --self-test
-python ref/aegir_sketch.py --list-algs
-python tests/test_aegir.py
+PYTHONPATH=ref python ref/aegir_sketch.py --self-test
+PYTHONPATH=ref python ref/aegir_sketch.py --list-algs
+PYTHONPATH=ref python tests/test_aegir.py
 # optional DCH-768 (requires: pip install kyber-py)
-python ref/aegir_sketch.py --self-test
+PYTHONPATH=ref python ref/aegir_sketch.py --self-test
 ```
 
 ## Parse law
@@ -170,11 +166,10 @@ Package name: **`ascent-wire`** (import `ascent`). Requires Python 3.10+. Option
 ### Golden lock (JS must match Python)
 
 ```bash
-set PYTHONPATH=ref
-python tests/test_ascent_codec.py
+PYTHONPATH=ref python tests/test_ascent_codec.py
 node tests/run_js_lock.js
-python tests/test_js_python_lock.py
-python tests/test_skypulse.py
+PYTHONPATH=ref python tests/test_js_python_lock.py
+PYTHONPATH=ref python tests/test_skypulse.py
 ```
 
 ## Agent loops

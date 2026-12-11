@@ -93,7 +93,7 @@
       "name": "Which version should I cite?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Three surfaces, on purpose: SPEC 1.0.0-rc1 is the wire law. Nexus / architecture card is 4.0.1 Delay Hull (TURN 0xC6 contact window; Cont and P9 stay frozen). Packages ascent-wire 2.2.0 are published on PyPI and npm. A Nexus card bump does not thaw the RC freeze."
+        "text": "Three surfaces, on purpose: SPEC 1.0.0-rc1 is the wire law. Nexus / architecture card is 4.0.1 Delay Hull (TURN 0xC6 contact window; Cont and P9 stay frozen). Packages ascent-wire 2.2.1 are the Python and JavaScript packages in this repository. A Nexus card bump does not thaw the RC freeze."
       }
     },
     {
@@ -135,7 +135,7 @@
     <a href="https://github.com/Pitchfork-and-Torch/ascent" rel="noopener">GitHub</a>
   </div>
   <div class="topnav-right">
-    <button type="button" class="btn-cmdk" id="btn-cmdk" aria-haspopup="dialog" aria-controls="cmdk">
+    <button type="button" class="btn-cmdk" id="btn-cmdk" aria-haspopup="dialog" aria-controls="cmdk" aria-label="Search commands">
       <span class="cmdk-label">Search</span>
       <kbd>Ctrl K</kbd>
     </button>
@@ -583,7 +583,7 @@
   <section id="install">
     <div class="sec-label">Install</div>
     <h2>Use the codec, not only the lab.</h2>
-    <p class="lede">SPEC <strong>1.0.0-rc1</strong> is frozen for implementers. <strong>ascent-wire 2.2.0</strong> is published on <strong>PyPI</strong> (Python) and <strong>npm</strong> (JavaScript). Nexus UI is <strong>4.0.1 Delay Hull</strong>.</p>
+    <p class="lede">SPEC <strong>1.0.0-rc1</strong> is frozen for implementers. <strong>ascent-wire 2.2.1</strong> is the package in this repository for <strong>PyPI</strong> (Python) and <strong>npm</strong> (JavaScript). Nexus UI is <strong>4.0.1 Delay Hull</strong>.</p>
     <div class="grid-2">
       <div class="panel">
         <div class="panel-title">Python (PyPI)</div>
@@ -738,7 +738,7 @@ ASCENT-D: full RS(255,223) P9 for spool / deep-space / high-BER only</pre>
       </details>
       <details class="faq-item">
         <summary>Which version should I cite?</summary>
-        <p>Three surfaces, on purpose: SPEC <strong>1.0.0-rc1</strong> is the wire law. Nexus / architecture card is <strong>4.0.1 Delay Hull</strong> (TURN 0xC6 contact window; Cont and P9 stay frozen). Packages <strong>ascent-wire 2.2.0</strong> are published on PyPI and npm. A Nexus card bump does not thaw the RC freeze.</p>
+        <p>Three surfaces, on purpose: SPEC <strong>1.0.0-rc1</strong> is the wire law. Nexus / architecture card is <strong>4.0.1 Delay Hull</strong> (TURN 0xC6 contact window; Cont and P9 stay frozen). Packages <strong>ascent-wire 2.2.1</strong> are the Python and JavaScript packages in this repository. A Nexus card bump does not thaw the RC freeze.</p>
       </details>
       <details class="faq-item">
         <summary>Does ASCENT unlock OrbitStack dual-gate?</summary>
@@ -752,7 +752,7 @@ ASCENT-D: full RS(255,223) P9 for spool / deep-space / high-BER only</pre>
       <div>
         <strong style="color:var(--text)">ASCENT Nexus</strong> · Wire Lab 4.0 Delay Hull<br>
         ASCII Successor with Compatible Encoding of Named Text · MIT · Pitchfork and Torch<br>
-        SPEC <strong style="color:var(--text)">v1.0.0-rc1</strong> · Nexus / architecture card <strong style="color:var(--text)">v4.0.1</strong> · ascent-wire <strong style="color:var(--text)">2.2.0</strong>
+        SPEC <strong style="color:var(--text)">v1.0.0-rc1</strong> · Nexus / architecture card <strong style="color:var(--text)">v4.0.1</strong> · ascent-wire <strong style="color:var(--text)">2.2.1</strong>
       </div>
       <div>
         <a href="https://x.com/suddenlyjon" target="_blank" rel="noopener noreferrer">@suddenlyjon</a> ·
@@ -768,7 +768,7 @@ ASCENT-D: full RS(255,223) P9 for spool / deep-space / high-BER only</pre>
 <div class="cmdk-backdrop" id="cmdk" data-open="false" hidden>
   <div class="cmdk" role="dialog" aria-modal="true" aria-labelledby="cmdk-label">
     <div id="cmdk-label" class="visually-hidden" style="position:absolute;left:-9999px">Command palette</div>
-    <input class="cmdk-input" id="cmdk-input" type="search" placeholder="Jump, load a sample, or run an action..." autocomplete="off" spellcheck="false">
+    <input class="cmdk-input" id="cmdk-input" type="search" placeholder="Jump, load a sample, or run an action..." autocomplete="off" spellcheck="false" aria-labelledby="cmdk-label" aria-controls="cmdk-list" aria-autocomplete="list">
     <div class="cmdk-list" id="cmdk-list" role="listbox"></div>
   </div>
 </div>

@@ -22,7 +22,7 @@
   --color-bg-muted: oklch(0.228 0.02 var(--hue-void));
   --color-fg-default: oklch(0.945 0.012 var(--hue-void));
   --color-fg-muted: oklch(0.7 0.028 var(--hue-void));
-  --color-fg-subtle: oklch(0.54 0.03 var(--hue-void));
+  --color-fg-subtle: oklch(0.64 0.03 var(--hue-void));
   --color-fg-on-brand: oklch(0.2 0.045 var(--hue-teal));
   --color-border-default: oklch(0.28 0.024 var(--hue-void));
   --color-border-strong: oklch(0.38 0.03 var(--hue-void));

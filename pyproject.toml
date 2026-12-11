@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ascent-wire"
-version = "2.2.0"
+version = "2.2.1"
 description = "ASCENT wire codec: ASCII-successor stream with agents, multimodal, SkyPulse PATHHINT, deep-space ECC"
 readme = "README.md"
 license = "MIT"
