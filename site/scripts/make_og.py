@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """ASCENT tweet/OG card - exact 1200x630 raster (Pillow).
 
-v3.0.1: Crystal Wire premium hero card - Fontshare Clash Display + Satoshi,
+v4.0.1: Delay Hull share card - Fontshare Clash Display + Satoshi,
 cinematic void, ascending wire constellation (not the dense stack panel).
 ASCII hyphens only in drawn text (no em/en dashes).
 """

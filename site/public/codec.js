@@ -2055,7 +2055,7 @@
     HELLO_UNIVERSE_HEX: HELLO_UNIVERSE_HEX,
     HEADER_MAGIC: HEADER_MAGIC,
     AscentError: AscentError,
-    version: "2.2.0-delay-hull",
+    version: "2.2.1-delay-hull",
   };
 
   global.AscentCodec = AscentCodec;

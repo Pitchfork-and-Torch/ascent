@@ -32,5 +32,5 @@ module.exports = {
   AscentCodec: ctx.AscentCodec,
   AscentRS: ctx.AscentRS,
   AscentDLab: ctx.AscentDLab,
-  version: "2.2.0",
+  version: "2.2.1",
 };

@@ -7,8 +7,7 @@ Legal rails:
 - Does NOT transmit RF. No satellite commanding. Receive-side / lab simulation only.
 
 Run from repo root:
-  set PYTHONPATH=ref
-  py -3 tests/test_ascent_d_satellite.py
+  PYTHONPATH=ref python tests/test_ascent_d_satellite.py
 """
 from __future__ import annotations
 

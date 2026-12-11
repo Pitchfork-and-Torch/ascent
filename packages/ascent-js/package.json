@@ -1,6 +1,6 @@
-﻿{
+{
   "name": "ascent-wire",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "description": "ASCENT wire codec (browser/Node) - frozen Cont packing, agent/MM frames, SkyPulse PATHHINT, RS(255,223) ASCENT-D lab. Pitchfork-and-Torch.",
   "license": "MIT",
   "type": "commonjs",

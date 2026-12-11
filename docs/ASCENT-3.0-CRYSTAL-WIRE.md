@@ -7,13 +7,13 @@
 
 ## Intent
 
-Raise the public Wire Lab to the Grok Build 4.6 premium bar without remapping the wire. Keep teal/cyan parse-law identity, manifesto voice, and Hello Universe. Add product chrome a lab can live in.
+Raise the public Wire Lab presentation without remapping the wire. Keep teal/cyan parse-law identity, manifesto voice, and Hello Universe. Add product chrome a lab can live in.
 
 ## Surface
 
 Hybrid marketing + lab dashboard.
 
-Skills applied: premium-web-design, premium-design-tokens, premium-typography, fontshare-priority, premium-layout-systems, premium-ui-surfaces, premium-ui-motion, premium-marketing-site-ux, premium-saas-dashboard-ux, premium-ui-a11y, premium-ui-performance, fleet-visitor-counter, site-upgrade-seo-aeo-cf, first-pass-ship, utf8-hygiene.
+The pass covered type, color, layout, motion, and accessibility. The wire did not change.
 
 ## What changed
 

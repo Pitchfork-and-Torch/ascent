@@ -1,6 +1,6 @@
 # ASCENT SkyPulse
 
-**Status:** Additive (ascent-wire **2.2.0**; Nexus architecture card **4.0.1** Delay Hull). SPEC 1.0.0-rc1 parse law unchanged. PATHHINT wire from 2.1.0 is unchanged.  
+**Status:** Additive (ascent-wire **2.2.1**; Nexus architecture card **4.0.1** Delay Hull). SPEC 1.0.0-rc1 parse law unchanged. PATHHINT wire from 2.1.0 is unchanged.  
 **Unit:** PATHHINT / SKYSTATE (`0xC5`, schema `0x01`)  
 **Profiles:** usage note **ASCENT-E-LEO** vs **ASCENT-D** (not a new P0-P2 grammar)
 

@@ -1,6 +1,6 @@
 # Install ASCENT
 
-**SPEC:** 1.0.0-rc1 · **Nexus:** 4.0.1 Delay Hull · **ascent-wire:** 2.2.0 · MIT
+**SPEC:** 1.0.0-rc1 · **Nexus:** 4.0.1 Delay Hull · **ascent-wire:** 2.2.1 · MIT
 
 ## Python (`ascent-wire`)
 
@@ -24,10 +24,10 @@ pip install "ascent-wire[deep-space]"
 ### GitHub Release wheel / git
 
 ```bash
-# Release asset
+# Last published release wheel. This tree is 2.2.1.
 pip install ascent_wire-2.2.0-py3-none-any.whl
 
-# From git tag (Nexus release, package 2.2.0)
+# Nexus tag v4.0.1 shipped package 2.2.0.
 pip install "git+https://github.com/Pitchfork-and-Torch/ascent.git@v4.0.1"
 ```
 
@@ -71,8 +71,8 @@ Live lab: https://ascent.jonbailey.xyz/
 ## Golden lock
 
 ```bash
-set PYTHONPATH=ref
-python tests/test_ascent_codec.py
+# bash. On Windows cmd: set PYTHONPATH=ref first.
+PYTHONPATH=ref python tests/test_ascent_codec.py
 node tests/run_js_lock.js
 ```
 
@@ -80,8 +80,8 @@ node tests/run_js_lock.js
 
 | Registry | Status |
 |----------|--------|
-| **PyPI** `ascent-wire` | **Published 2.2.0** (2.1.0 stays up) |
-| **npm** `ascent-wire` | **Published 2.2.0** (2.1.0 stays up) |
+| **PyPI** `ascent-wire` | **2.2.1** in this tree (index updates on release; 2.2.0 stays installable) |
+| **npm** `ascent-wire` | **2.2.1** in this tree (index updates on release; 2.2.0 stays installable) |
 | GitHub Releases | Wheel + sdist also attached |
 | Trusted Publishing | `.github/workflows/publish-pypi.yml` (OIDC on release) |
 

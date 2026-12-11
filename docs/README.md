@@ -2,7 +2,7 @@
 
 | File | Use |
 |------|-----|
-| [ascent-infographic.png](ascent-infographic.png) | Full architecture card v3.0.1 Crystal Wire (README + site) |
+| [ascent-infographic.png](ascent-infographic.png) | Full architecture card v4.0.1 Delay Hull (README + site) |
 | [ascent-infographic.jpg](ascent-infographic.jpg) | JPEG twin |
 | [ascent-infographic-banner.jpg](ascent-infographic-banner.jpg) | Wide header / social crop |
 | [series/](series/) | 8-panel integration explainer series |
@@ -14,7 +14,7 @@
 | [SPEC-FREEZE-1.0-RC.md](SPEC-FREEZE-1.0-RC.md) | 1.0-RC freeze checklist |
 | [ENCODING-GUARD.md](ENCODING-GUARD.md) | LONG overlong / non-minimal reject (SPEC C.4.1) |
 
-**Current card:** ASCENT Nexus Wire Lab 4.0 Delay Hull · architecture **v4.0.1** (SkyPulse wire remains inside ascent-wire 2.2.0)
+**Current card:** ASCENT Nexus Wire Lab 4.0 Delay Hull · architecture **v4.0.1** (SkyPulse wire remains inside ascent-wire 2.2.1)
 
 ## Integration series (Desktop + docs)
 
@@ -30,7 +30,7 @@ Writes PNG/JPG to `Desktop/ASCENT-infographics/` and `docs/series/`.
 |-------|--------|
 | 01 | What is ASCENT |
 | 02 | Integration stack |
-| 03 | Wire Lab 2.0 (historical series title; current lab is 3.0 Crystal Wire) |
+| 03 | Wire Lab 2.0 (historical series title; current lab is 4.0 Delay Hull) |
 | 04 | Agent loop |
 | 05 | ASCENT-D erase-on-fail |
 | 06 | Package + golden lock |

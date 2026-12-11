@@ -2540,7 +2540,7 @@
     }
 
     window.ASCENT = {
-      version: "4.0.0-delay-hull",
+      version: "4.0.1-delay-hull",
       getState: function () {
         return state;
       },

@@ -3,8 +3,8 @@
 **Goal:** Freeze implementer-critical wire forms so multi-language codecs stay bit-identical.  
 **SPEC status today:** `1.0.0-rc1`  
 **Architecture / Nexus site (at RC):** `2.1.0` (SkyPulse additive; Cont freeze unchanged)  
-**Current Nexus / architecture card:** `4.0.0` Delay Hull (TURN `0xC6` + CHUNK goldens; did not thaw Cont or P9)  
-**Current wire packages:** `ascent-wire` 2.2.0 on PyPI and npm  
+**Current Nexus / architecture card:** `4.0.1` Delay Hull (TURN `0xC6` + CHUNK goldens; did not thaw Cont or P9)  
+**Current wire packages:** `ascent-wire` 2.2.1  
 **Packing:** Cont `0xA0-0xBF` (5-bit) frozen  
 **RC date:** 2026-07-31  
 
@@ -73,7 +73,7 @@ Golden: `tests/freeze_vectors.json` key `p9_hello_frame_hex` (297 B for Hello un
 
 | # | Check | How |
 |---|--------|-----|
-| 1 | Python goldens | `PYTHONPATH=ref py -3 tests/test_ascent_codec.py` |
+| 1 | Python goldens | `PYTHONPATH=ref python tests/test_ascent_codec.py` |
 | 2 | JS/Python lock | `node tests/run_js_lock.js` |
 | 3 | Hello Universe 132 B | `ascent self-test` / decode CLI |
 | 4 | P9 encode match | freeze_vectors p9 hex |
@@ -87,8 +87,7 @@ Golden: `tests/freeze_vectors.json` key `p9_hello_frame_hex` (297 B for Hello un
 `tests/freeze_vectors.json` - regenerate with:
 
 ```bash
-set PYTHONPATH=ref
-py -3 -c "exec(open('tests/gen_freeze_vectors.py',encoding='utf-8').read())"
+python tests/gen_freeze_vectors.py
 ```
 
 (or the inline generator used in the monorepo session)
@@ -96,8 +95,8 @@ py -3 -c "exec(open('tests/gen_freeze_vectors.py',encoding='utf-8').read())"
 ## After RC
 
 1. Tag SPEC `1.0.0-rc1` in SPEC.md header (content freeze)  
-2. Nexus UI may bump independently (shipped 4.0.0 Delay Hull; Cont/P9 stay frozen)  
-3. `ascent-wire` 2.2.0 published on PyPI and npm  
+2. Nexus UI may bump independently (current card 4.0.1 Delay Hull; Cont/P9 stay frozen)  
+3. `ascent-wire` 2.2.1 is the package version in this tree  
 4. JS package name is `ascent-wire` (mirrors `site/public/ascent_codec.js`)  
 
 ## Explicitly still draft (OK for RC)
